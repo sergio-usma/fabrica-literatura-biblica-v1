@@ -1,0 +1,33 @@
+# INNOVALABS — Fábrica de Literatura Bíblica v4.0 Python App
+# Optimized for NVIDIA Jetson AGX Orin (aarch64 / Ubuntu 22.04)
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+websockets==13.1
+jinja2==3.1.4
+python-multipart==0.0.12
+aiofiles==24.1.0
+
+# HTTP
+httpx[http2]==0.27.2
+anyio==4.6.2
+
+# Data / validation
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# Google APIs
+google-api-python-client==2.154.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+
+# Utilities
+tenacity==9.0.0
+rich==13.9.4
+typer==0.13.1
+APScheduler==3.10.4
+
+# Monitoring
+psutil==6.1.0
